@@ -1,2 +1,2 @@
 # Intro
-it contain resume ,and introduction 
+It contain resume :a concise document summarizing an individual's professional background, skills, and accomplishments, used primarily for job applications. It's a marketing tool that highlights qualifications to potential employers, aiming to secure an interview. Essentially, it's a snapshot of a person's career, showcasing relevant experiences and abilities to demonstrate their suitability for a specific role.
